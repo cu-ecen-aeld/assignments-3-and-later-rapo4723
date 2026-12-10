@@ -1,12 +1,12 @@
 #CROSS_COMPILE := aarch64-none-linux-gnu-
-CC := gcc
+CC ?= gcc
 SRC := writer.c
-TARGET = writer
+TARGET := writer
 
 all: $(TARGET)
 
-$(TARGET) :
-	$(CROSS_COMPILE)$(CC) $(SRC) -o $(TARGET)
+$(TARGET): $(SRC)
+	$(CC) $(SRC) -o $(TARGET)
 
 clean:
-	-rm -f *.o $(TARGET)
+	rm -f $(TARGET) *.o
