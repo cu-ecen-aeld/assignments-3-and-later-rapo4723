@@ -8,7 +8,7 @@
  * the joiner thread.
  */
 struct thread_data{
-    /*
+    /**
      * TODO: add other values your thread will need to manage
      * into this structure, use this structure to communicate
      * between the start_thread_obtaining_mutex function and

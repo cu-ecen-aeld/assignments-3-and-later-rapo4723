@@ -30,7 +30,6 @@ void* threadfunc(void* thread_param)
     return data;
 }
 
-
 bool start_thread_obtaining_mutex(pthread_t *thread, pthread_mutex_t *mutex,int wait_to_obtain_ms, int wait_to_release_ms)
 {
     /**
@@ -41,7 +40,7 @@ bool start_thread_obtaining_mutex(pthread_t *thread, pthread_mutex_t *mutex,int 
      *
      * See implementation details in threading.h file comment block
      */
-     
+    
 	struct thread_data* data = malloc(sizeof(struct thread_data));
 	    if (!data) return false;
 
@@ -57,3 +56,4 @@ bool start_thread_obtaining_mutex(pthread_t *thread, pthread_mutex_t *mutex,int 
 
     return true;
 }
+
